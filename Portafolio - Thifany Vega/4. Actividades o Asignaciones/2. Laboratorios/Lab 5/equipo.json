@@ -1,0 +1,12 @@
+{
+  "integrante_a": {
+    "nombre": "Thifany Vega",
+    "github_user": "Thiany17",
+    "rol": "Lider de Integracion"
+  },
+  "integrante_b": {
+    "nombre": "Norlan Gago",
+    "github_user": "Sucaritas24",
+    "rol": "Desarrollador Secundario"
+  }
+}
